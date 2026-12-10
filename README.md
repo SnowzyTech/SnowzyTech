@@ -27,7 +27,7 @@ I led a three-developer team that built the operations system for a Nigerian hea
 | **NutriHealth Staff Platform** | Staff onboarding, training modules with scoring, digital handbook and HR records | [Live](https://www.nutrihealthconsult.com) · [Code](https://github.com/SnowzyTech/Nutrihealth_Staff_Management) |
 | **MySkin Aesthetics Clinics** | Clinic website with treatment catalogue, consultation booking and skincare shop | [Live](https://myskinaestheticsclinic.com) · [Code](https://github.com/SnowzyTech/myskinclinic) |
 | **Assetiv** | Property-management SaaS I co-founded: tenant portal, rent tracking, WhatsApp rent reminders, e-signed leases | [Live](https://asetiv-liart.vercel.app) |
-| **Coddnet** | My software company, building custom CRMs and WhatsApp automation for Nigerian businesses | [Live](https://coddnet.com) · [Code](https://github.com/SnowzyTech/codnet) |
+
 
 ---
 
